@@ -1,0 +1,62 @@
+{
+  "site_name": "Disaster Learning Hub",
+  "nav_modules": "Disaster Modules",
+  "nav_quiz": "Quiz",
+  "nav_alerts": "Alerts",
+
+  "hero_title": "Educational Modules for Safer Campuses",
+  "hero_subtitle": "Learn about various disasters through text, images, animations, sign-language videos, and audio explanations.",
+  "start_learning": "Start Learning",
+
+  "explore_modules_title": "Explore Disaster Learning Modules",
+  "explore_modules_subtitle": "Each module includes text, images, animations, sign-language videos, and audio explanations.",
+
+  "eq_title": "Earthquake Safety",
+  "eq_desc": "Learn causes, intensity scales, building safety & the Drop-Cover-Hold technique.",
+  "flood_title": "Flood Preparedness",
+  "flood_desc": "Understand warnings, flood levels, evacuation steps & rescue measures.",
+  "fire_title": "Fire & Industrial Hazards",
+  "fire_desc": "Fire classes, extinguisher usage, electrical fire handling & lab safety.",
+  "explore_btn": "Explore Learning",
+
+  "view_all_disasters": "View All Disasters →",
+
+  "inclusive_title": "Inclusive Learning Features",
+  "flood_caption": "Flood",
+  "eq_caption": "Earthquake",
+  "forest_caption": "Forest Fire",
+  "nepal_caption": "Nepal Earthquake",
+
+  "quiz_title": "Test Your Understanding",
+  "quiz_subtitle": "Attempt quizzes and track your score on the leaderboard.",
+  "quiz_mcq": "Normal MCQ quizzes",
+  "quiz_audio": "Audio-based questions",
+  "quiz_sign": "Sign-language quizzes",
+  "quiz_badges": "Leaderboard & badges",
+  "go_to_quiz": "Go to Quiz",
+
+  "sample_question_label": "Sample Question",
+  "sample_question": "What should you do during an earthquake?",
+  "opt_stairs": "Run towards staircase",
+  "opt_windows": "Stand near windows",
+  "opt_dch": "Drop, Cover & Hold",
+  "opt_elevator": "Use the elevator",
+
+  "alerts_title": "Alerts & Evacuation Overview",
+  "alerts_desc": "Learn how sensor-based alerts and smart evacuation routes help during emergencies.",
+  "status_title": "Live Alert Status",
+  "status_desc": "Fire, flood & earthquake alerts will appear here.",
+  "status_normal": "Status: Normal",
+  "evac_title": "Evacuation Route Demo",
+  "evac_desc": "Explore routes based on school / college building layout.",
+  "evac_view": "View Route →",
+  "arvr_title": "AR/VR Mock Drills",
+  "arvr_desc": "Train using immersive AR & VR safety simulations.",
+  "arvr_more": "Learn More →",
+
+  "footer_text": "© 2025 Disaster Learning Hub – Educational Modules",
+  "footer_about": "About",
+  "footer_team": "Team",
+  "footer_contact": "Contact"
+}
+
